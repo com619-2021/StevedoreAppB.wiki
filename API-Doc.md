@@ -1,0 +1,7 @@
+### REST endpoints so far
+
+Swagger can be found in running project under: [http://localhost:8080/swagger-ui.html#/](http://localhost:8080/swagger-ui.html#/)
+
+**/api/OrderManager/order** is an endpoint which can be used to CRUD orders.
+
+**/api/shipArrived** is an endpoint used for updating the status of an ship in our system.
