@@ -9,8 +9,10 @@ is an endpoint which can be used to CRUD orders.
 is an endpoint used for updating the status of an ship in our system.
 
 It returns this object at the moment (if you need changes tell us please)
-`{
+```
+{
   "message": "Arrival accepted",
   "date": "2021-11-16",
   "accepted": true
-}`
+}
+```
