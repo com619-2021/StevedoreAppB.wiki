@@ -1,5 +1,4 @@
 # Creating a Stevedores Service Order
-
 ```
 {
     "shipName": "Boaty McBoatface",
@@ -17,6 +16,14 @@
     }
 }
 ```
-
 # Billing
-
+```
+{
+    "ID": 1234567890,
+    "Order": {
+            "Description": "Cargo, Waste and Water Service Order",
+            "Type": "Stevedores Services",
+            "Cost": 42.42
+     }
+}
+```
